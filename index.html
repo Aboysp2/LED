@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>لاباركوه انجلش | مركز لاباركوه للغات</title>
+<link id="favicon-link" rel="icon" type="image/svg+xml">
+<link id="apple-touch-icon" rel="apple-touch-icon">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -71,8 +73,9 @@
   }
   .brand-title span { font-size: 11.5px; color: var(--muted); font-family: 'Poppins', sans-serif; font-weight: 600; }
   .emblem-box {
-    width: 46px; height: 46px; border-radius: 50%; overflow: hidden;
+    width: 48px; height: 48px; border-radius: 50%; overflow: hidden;
     border: 2.5px solid var(--chad-yellow); background: var(--chad-blue); flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0,38,100,.18);
   }
   .emblem-box svg, .emblem-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -238,6 +241,8 @@
   @media (max-width: 760px) { .video-stage { grid-template-columns: 1fr; text-align: center; } }
   .instructor-avatar { width: 196px; height: 196px; margin: 0 auto; border-radius: 50%; background: #002664; border: 4px solid var(--chad-yellow); display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .instructor-avatar img, .instructor-avatar svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .instructor-avatar.speaking { box-shadow: 0 0 0 6px rgba(254, 203, 0, 0.32); animation: logoPulse 1.1s infinite alternate ease-in-out; }
+  @keyframes logoPulse { from { transform: scale(1.01); } to { transform: scale(1.06); } }
   .board-panel { background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(255,255,255,0.16); border-radius: 16px; padding: 18px; }
   .board-tag { display: inline-block; background: var(--chad-yellow); color: var(--chad-blue); font-weight: 900; font-size: 12px; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
   .board-rule { font-size: 20px; font-weight: 900; color: #fff; margin-bottom: 8px; }
@@ -257,14 +262,36 @@
 </style>
 </head>
 <body>
-<svg id="emblem-svg" viewBox="0 0 120 120" style="display:none">
-  <rect x="0" y="0" width="40" height="120" fill="#002664"/>
-  <rect x="40" y="0" width="40" height="120" fill="#FECB00"/>
-  <rect x="80" y="0" width="40" height="120" fill="#C60C30"/>
-  <circle cx="60" cy="60" r="44" fill="#002664" stroke="#FECB00" stroke-width="5"/>
-  <path d="M36 68 Q60 56 84 68 L84 82 Q60 70 36 82 Z" fill="#ffffff"/>
-  <polygon points="60,34 38,45 60,56 82,45" fill="#FECB00"/>
-  <line x1="76" y1="48" x2="76" y2="65" stroke="#FECB00" stroke-width="3"/>
+<!-- شعار لاباركوه انجلش المدمج (مستوحى من الأيقونة المرفقة بألوان علم تشاد) -->
+<svg id="emblem-svg" viewBox="0 0 240 240" style="display:none" aria-hidden="true">
+  <defs>
+    <clipPath id="emblem-clip">
+      <circle cx="120" cy="120" r="108"/>
+    </clipPath>
+    <linearGradient id="gold-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff099"/>
+      <stop offset="50%" stop-color="#d49b00"/>
+      <stop offset="100%" stop-color="#fce055"/>
+    </linearGradient>
+    <radialGradient id="navy-core" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#143b7d"/>
+      <stop offset="100%" stop-color="#06193b"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#emblem-clip)">
+    <rect x="0" y="0" width="80" height="240" fill="#002664"/>
+    <rect x="80" y="0" width="80" height="240" fill="#FECB00"/>
+    <rect x="160" y="0" width="80" height="240" fill="#C60C30"/>
+  </g>
+  <circle cx="120" cy="120" r="110" fill="none" stroke="url(#gold-ring)" stroke-width="9"/>
+  <circle cx="120" cy="120" r="78" fill="url(#navy-core)" stroke="url(#gold-ring)" stroke-width="6"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="rgba(254,203,0,0.45)" stroke-width="1.8"/>
+  <polygon points="56,116 60,124 68,125 62,130 64,138 56,134 48,138 50,130 44,125 52,124" fill="#FECB00"/>
+  <polygon points="184,116 188,124 196,125 190,130 192,138 184,134 176,138 178,130 172,125 180,124" fill="#FECB00"/>
+  <text x="120" y="114" text-anchor="middle" fill="#ffffff" font-family="Cairo, sans-serif" font-weight="900" font-size="31">لاباركوه</text>
+  <text x="120" y="148" text-anchor="middle" fill="#FECB00" font-family="Cairo, sans-serif" font-weight="800" font-size="25">انجلش</text>
+  <polygon points="120,156 102,165 120,174 138,165" fill="#FECB00"/>
+  <path d="M106,173 L106,184 Q120,180 134,184 L134,173 Z" fill="#ffffff"/>
 </svg>
 
 <header>
@@ -290,7 +317,7 @@
     <div class="hero">
       <div>
         <h2>من الحروف إلى الاحتراف 🚀</h2>
-        <p>مسار تعليمي متكامل بأسلوب <strong>Duolingo</strong> من <span class="hero-brand">مركز لاباركوه للغات</span>: قواعد، تعابير يومية، 6 حوارات عامة، مواضيع ثقافية تشادية مترجمة، قاموس 999 كلمة مرتب أبجدياً مع اختبار مخصص، وامتحان إتقان متنوع (80%+).</p>
+        <p>مسار تعليمي متكامل من <span class="hero-brand">مركز لاباركوه للغات</span>: قواعد، تعابير يومية، 6 حوارات عامة، مواضيع ثقافية تشادية مترجمة، قاموس 999 كلمة مرتب أبجدياً مع اختبار مخصص، وامتحان إتقان متنوع (80%+).</p>
         <div class="hero-actions">
           <button id="continue-btn" class="btn" onclick="openCurrentStage()">ابدأ المستوى A1</button>
           <button class="btn btn-back" id="unlock-toggle-btn" onclick="toggleUnlockAll()">🔓 فتح كل المراحل للمراجعة</button>
@@ -403,6 +430,24 @@
 <script>
 const LABARKOH_LOGO_SRC = './logo.png';
 
+function getEmbeddedEmblemDataUri(){
+  const svg = document.getElementById('emblem-svg');
+  if(!svg) return '';
+  const clone = svg.cloneNode(true);
+  clone.removeAttribute('id');
+  clone.style.display = 'block';
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(clone.outerHTML);
+}
+
+function applyAppIcons(){
+  const uri = getEmbeddedEmblemDataUri();
+  if(!uri) return;
+  const fav = document.getElementById('favicon-link');
+  const apple = document.getElementById('apple-touch-icon');
+  if(fav) fav.href = uri;
+  if(apple) apple.href = uri;
+}
+
 const ALPHABET = [
   ['Aa','Apple'],['Bb','Book'],['Cc','Cat'],['Dd','Door'],['Ee','Eagle'],['Ff','Flag'],['Gg','Green'],['Hh','House'],['Ii','Ice'],
   ['Jj','Juice'],['Kk','Key'],['Ll','Lamp'],['Mm','Moon'],['Nn','Name'],['Oo','Ocean'],['Pp','Pen'],['Qq','Queen'],['Rr','River'],
@@ -414,7 +459,6 @@ const R_CONTROLLED_RULES = [['ar','آر',['car','star']],['or','أُور',['fork
 const SPECIAL_CLUSTERS = [['tion','شَن',['nation','station']],['ture','تْشَر',['picture','nature']]];
 const SILENT_LETTERS = [['k','قبل n',['know','knife']],['w','قبل r',['write','wrong']],['b','بعد m',['climb','lamb']]];
 
-// قاعدة كلمات أساسية + توليد مكمل مضبوط ليصل العدد الإجمالي إلى 999 كلمة بالضبط
 const BASE_WORDS = [
   ['ability','قدرة'],['able','قادر'],['about','حول / عن'],['above','فوق'],['accept','يقبل'],['according','وفقاً'],['account','حساب'],['across','عبر'],['act','يتصرف'],['action','فعل / عمل'],
   ['activity','نشاط'],['actually','فعلاً'],['add','يضيف'],['address','عنوان'],['administration','إدارة'],['admit','يعترف'],['adult','بالغ'],['affect','يؤثر'],['after','بعد'],['afternoon','بعد الظهر'],
@@ -577,7 +621,7 @@ const STAGES = [
 ];
 
 const PASS_THRESHOLD = 0.8, MAX_HEARTS = 5;
-let state = JSON.parse(localStorage.getItem('labarkoh_duo_v6') || 'null') || { xp:0, completed:[], streak:1, hearts:MAX_HEARTS, unlockAll:false, lastDay:null };
+let state = JSON.parse(localStorage.getItem('labarkoh_duo_v7') || 'null') || { xp:0, completed:[], streak:1, hearts:MAX_HEARTS, unlockAll:false, lastDay:null };
 let currentFilter='all', phonicsOpen=false, dictOpen=false, currentStage=null;
 let selectedAlpha='ALL', dictQuizCount=25, dictQuizItems=[], dictQuizIdx=0, dictQuizScore=0, dictQuizAnswered=false, dictQuizTimer=null;
 let fcIdx=0, fcFlipped=false, quizItems=[], quizIdx=0, quizScore=0, quizCombo=0, quizAnswered=false, quizNextTimer=null;
@@ -589,7 +633,7 @@ const mix = a => { a=[...a]; for(let i=a.length-1;i>0;i--){const j=Math.random()
 
 function isStageUnlocked(i){ return state.unlockAll || i===0 || state.completed.includes(STAGES[i-1].id); }
 function getNextStageIndex(){ const i=STAGES.findIndex(s=>!state.completed.includes(s.id)); return i===-1?0:i; }
-function saveState(){ localStorage.setItem('labarkoh_duo_v6', JSON.stringify(state)); updateStats(); }
+function saveState(){ localStorage.setItem('labarkoh_duo_v7', JSON.stringify(state)); updateStats(); }
 
 function updateStats(){
   $('stat-done').textContent=state.completed.length; $('stat-xp').textContent=state.xp;
@@ -602,8 +646,17 @@ function updateStats(){
 }
 
 function createLogoElement(altText='شعار لاباركوه انجلش'){
-  const img=document.createElement('img'); img.src=LABARKOH_LOGO_SRC; img.alt=altText;
-  img.onerror=()=>{ const tpl=$('emblem-svg'); if(!tpl||!img.parentElement)return; const s=tpl.cloneNode(true); s.removeAttribute('id'); s.style.display='block'; img.replaceWith(s); };
+  const img=document.createElement('img');
+  img.src=getEmbeddedEmblemDataUri() || LABARKOH_LOGO_SRC;
+  img.alt=altText;
+  img.onerror=()=>{
+    const tpl=$('emblem-svg');
+    if(!tpl||!img.parentElement)return;
+    const s=tpl.cloneNode(true);
+    s.removeAttribute('id');
+    s.style.display='block';
+    img.replaceWith(s);
+  };
   return img;
 }
 function mountEmblem(){ const b=$('header-emblem'); if(!b)return; b.innerHTML=''; b.appendChild(createLogoElement()); }
@@ -799,7 +852,7 @@ function checkQuiz(btn,ok){
 }
 
 if('speechSynthesis' in window){loadVoices();window.speechSynthesis.onvoiceschanged=loadVoices;}
-mountEmblem(); renderLetters(); initAlphaBar(); renderDictionary(); updateStats(); syncFilterButtons(); renderHome();
+applyAppIcons(); mountEmblem(); renderLetters(); initAlphaBar(); renderDictionary(); updateStats(); syncFilterButtons(); renderHome();
 </script>
 </body>
 </html>
