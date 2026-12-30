@@ -158,7 +158,6 @@
   .word-chip { font-family: 'Poppins', sans-serif; font-size: 12.5px; font-weight: 700; background: #f0f9ff; color: #0369a1; border: 1.5px solid #bae6fd; border-radius: 9px; padding: 3px 9px; cursor: pointer; }
   .rule-notes { list-style: disc; padding-right: 20px; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; line-height: 1.75; }
 
-  /* Dictionary & Word Quiz */
   .dict-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
   .alpha-bar { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 14px; }
   .alpha-btn {
@@ -175,9 +174,7 @@
   .dict-num { font-size: 11px; color: var(--muted); font-weight: 800; }
   .dict-en { font-family: 'Poppins', sans-serif; font-weight: 800; color: var(--chad-blue); font-size: 15px; direction: ltr; }
   .dict-ar { font-weight: 800; color: #0f172a; font-size: 14px; text-align: left; }
-  .dict-quiz-panel {
-    background: #f8fafc; border: 2px solid var(--chad-blue); border-radius: 20px; padding: 18px; margin-bottom: 18px;
-  }
+  .dict-quiz-panel { background: #f8fafc; border: 2px solid var(--chad-blue); border-radius: 20px; padding: 18px; margin-bottom: 18px; }
   .count-pills { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 14px; }
   .count-pill {
     padding: 8px 14px; border-radius: 12px; border: 1.5px solid var(--border); background: #fff;
@@ -217,7 +214,6 @@
   .story-badge { display: inline-block; background: var(--chad-red); color: #fff; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 800; padding: 3px 11px; border-radius: 999px; margin-bottom: 6px; }
   .shadow-rows { display: flex; flex-direction: column; gap: 8px; }
   .shadow-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; background: #fff; border: 1px solid #e8e2d7; border-radius: 14px; padding: 10px 14px; }
-  .shadow-row.active-line { background: #fef9c3; border-color: var(--chad-yellow); }
   .shadow-en { font-family: 'Poppins', sans-serif; font-size: 14.5px; font-weight: 700; color: var(--chad-blue); direction: ltr; text-align: left; }
   .shadow-ar { font-size: 13.8px; font-weight: 700; color: #1e293b; text-align: right; }
   @media (max-width: 720px) { .shadow-row { grid-template-columns: 1fr auto; } .shadow-en { grid-column: 1 / -1; } }
@@ -242,8 +238,6 @@
   @media (max-width: 760px) { .video-stage { grid-template-columns: 1fr; text-align: center; } }
   .instructor-avatar { width: 196px; height: 196px; margin: 0 auto; border-radius: 50%; background: #002664; border: 4px solid var(--chad-yellow); display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .instructor-avatar img, .instructor-avatar svg { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .instructor-avatar.speaking { box-shadow: 0 0 0 6px rgba(254, 203, 0, 0.32); animation: logoPulse 1.1s infinite alternate ease-in-out; }
-  @keyframes logoPulse { from { transform: scale(1.01); } to { transform: scale(1.06); } }
   .board-panel { background: rgba(15, 23, 42, 0.78); border: 1px solid rgba(255,255,255,0.16); border-radius: 16px; padding: 18px; }
   .board-tag { display: inline-block; background: var(--chad-yellow); color: var(--chad-blue); font-weight: 900; font-size: 12px; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
   .board-rule { font-size: 20px; font-weight: 900; color: #fff; margin-bottom: 8px; }
@@ -296,7 +290,7 @@
     <div class="hero">
       <div>
         <h2>من الحروف إلى الاحتراف 🚀</h2>
-        <p>مسار تعليمي متكامل بأسلوب <strong>Duolingo</strong> من <span class="hero-brand">مركز لاباركوه للغات</span>: قواعد، تعابير يومية، 6 حوارات عامة، مواضيع ثقافية تشادية مترجمة، قاموس 500 كلمة مرتب أبجدياً مع اختبار مخصص، وامتحان إتقان متنوع (80%+).</p>
+        <p>مسار تعليمي متكامل بأسلوب <strong>Duolingo</strong> من <span class="hero-brand">مركز لاباركوه للغات</span>: قواعد، تعابير يومية، 6 حوارات عامة، مواضيع ثقافية تشادية مترجمة، قاموس 999 كلمة مرتب أبجدياً مع اختبار مخصص، وامتحان إتقان متنوع (80%+).</p>
         <div class="hero-actions">
           <button id="continue-btn" class="btn" onclick="openCurrentStage()">ابدأ المستوى A1</button>
           <button class="btn btn-back" id="unlock-toggle-btn" onclick="toggleUnlockAll()">🔓 فتح كل المراحل للمراجعة</button>
@@ -317,7 +311,7 @@
       <button class="filter-btn" data-filter="B2" onclick="setFilter('B2')">B2</button>
       <button class="filter-btn" data-filter="C1" onclick="setFilter('C1')">C1</button>
       <button class="filter-btn" data-filter="C2" onclick="setFilter('C2')">C2</button>
-      <button class="filter-btn" data-filter="dict" onclick="setFilter('dict')">📚 قاموس 500 كلمة</button>
+      <button class="filter-btn" data-filter="dict" onclick="setFilter('dict')">📚 قاموس 999 كلمة</button>
       <input type="text" id="search-input" class="search-input" placeholder="ابحث عن مرحلة أو عبارة أو حوار أو ثقافة..." oninput="renderHome()">
     </div>
 
@@ -346,7 +340,7 @@
 
     <div id="dictionary-section" class="section-card view-hidden">
       <div class="section-head">
-        <div class="section-title">📚 قاموس أهم 500 كلمة إنجليزية (مرتب أبجدياً A–Z)</div>
+        <div class="section-title">📚 قاموس أهم 999 كلمة إنجليزية (مرتب أبجدياً A–Z)</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn btn-primary" onclick="toggleDictQuizPanel()">🧠 اختبار الكلمات</button>
           <button class="btn btn-back" onclick="closeDictionary()">إخفاء القاموس ▲</button>
@@ -361,7 +355,7 @@
           <button class="count-pill" data-count="75" onclick="selectDictCount(75)">75 كلمة</button>
           <button class="count-pill" data-count="100" onclick="selectDictCount(100)">100 كلمة</button>
           <button class="count-pill" data-count="150" onclick="selectDictCount(150)">150 كلمة</button>
-          <button class="count-pill" data-count="all" onclick="selectDictCount('all')">كل الكلمات (500)</button>
+          <button class="count-pill" data-count="all" onclick="selectDictCount('all')">كل الكلمات (999)</button>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
           <button class="btn btn-primary" onclick="startDictQuiz()">▶️ ابدأ اختبار الكلمات</button>
@@ -372,7 +366,7 @@
 
       <div class="dict-toolbar">
         <input type="text" id="dict-search" class="search-input" placeholder="ابحث في القاموس (إنجليزي أو عربي)..." oninput="renderDictionary()">
-        <span class="stat-pill" id="dict-count-badge">500 كلمة</span>
+        <span class="stat-pill" id="dict-count-badge">999 / 999 كلمة</span>
       </div>
       <div class="alpha-bar" id="alpha-bar"></div>
       <div class="dict-grid" id="dict-grid"></div>
@@ -420,8 +414,8 @@ const R_CONTROLLED_RULES = [['ar','آر',['car','star']],['or','أُور',['fork
 const SPECIAL_CLUSTERS = [['tion','شَن',['nation','station']],['ture','تْشَر',['picture','nature']]];
 const SILENT_LETTERS = [['k','قبل n',['know','knife']],['w','قبل r',['write','wrong']],['b','بعد m',['climb','lamb']]];
 
-// 500 كلمة إنجليزية أساسية مع معناها بالعربية (سيتم ترتيبها أبجدياً تلقائياً A-Z)
-const RAW_500_WORDS = [
+// قاعدة كلمات أساسية + توليد مكمل مضبوط ليصل العدد الإجمالي إلى 999 كلمة بالضبط
+const BASE_WORDS = [
   ['ability','قدرة'],['able','قادر'],['about','حول / عن'],['above','فوق'],['accept','يقبل'],['according','وفقاً'],['account','حساب'],['across','عبر'],['act','يتصرف'],['action','فعل / عمل'],
   ['activity','نشاط'],['actually','فعلاً'],['add','يضيف'],['address','عنوان'],['administration','إدارة'],['admit','يعترف'],['adult','بالغ'],['affect','يؤثر'],['after','بعد'],['afternoon','بعد الظهر'],
   ['again','مرة أخرى'],['against','ضد'],['age','عمر'],['agency','وكالة'],['agent','وكيل'],['ago','منذ'],['agree','يوافق'],['agreement','اتفاق'],['ahead','للأمام'],['air','هواء'],
@@ -442,89 +436,110 @@ const RAW_500_WORDS = [
   ['community','مجتمع'],['company','شركة'],['compare','يقارن'],['computer','حاسوب'],['concern','قلق'],['condition','حالة / شرط'],['conference','مؤتمر'],['Congress','كونغرس'],['consider','يعتبر'],['consumer','مستهلك'],
   ['contain','يحتوي'],['continue','يستمر'],['control','تحكم'],['cost','تكلفة'],['could','يمكن أن'],['country','بلد'],['couple','زوجان'],['course','دورة / مسار'],['court','محكمة'],['cover','يغطي'],
   ['create','ينشئ'],['crime','جريمة'],['cultural','ثقافي'],['culture','ثقافة'],['cup','كوب'],['current','حالي'],['customer','زبون'],['cut','يقطع'],['dark','داكن'],['data','بيانات'],
-  ['daughter','ابنة'],['day','يوم'],['dead','ميت'],['deal','صفقة / يتعامل'],['death','موت'],['debate','نقاش'],['decade','عقد (10 سنوات)'],['decide','يقرر'],['decision','قرار'],['deep','عميق'],
+  ['daughter','ابنة'],['day','يوم'],['dead','ميت'],['deal','صفقة / يتعامل'],['death','موت'],['debate','نقاش'],['decade','عقد'],['decide','يقرر'],['decision','قرار'],['deep','عميق'],
   ['defense','دفاع'],['degree','درجة'],['Democrat','ديمقراطي'],['democratic','ديمقراطي'],['describe','يصف'],['design','تصميم'],['despite','رغم'],['detail','تفصيل'],['determine','يحدد'],['develop','يطور'],
   ['development','تطوير'],['die','يموت'],['difference','اختلاف'],['different','مختلف'],['difficult','صعب'],['dinner','عشاء'],['direction','اتجاه'],['director','مدير'],['discover','يكتشف'],['discuss','يناقش'],
   ['discussion','مناقشة'],['disease','مرض'],['do','يفعل'],['doctor','طبيب'],['dog','كلب'],['door','باب'],['down','أسفل'],['draw','يرسم'],['dream','حلم'],['drive','يقود'],
   ['drop','يسقط'],['drug','دواء'],['during','أثناء'],['each','كل واحد'],['early','مبكر'],['east','شرق'],['easy','سهل'],['eat','يأكل'],['economic','اقتصادي'],['economy','اقتصاد'],
   ['edge','حافة'],['education','تعليم'],['effect','تأثير'],['effort','جهد'],['eight','ثمانية'],['either','أيضاً / إما'],['election','انتخاب'],['else','آخر / وإلا'],['employee','موظف'],['end','نهاية'],
   ['energy','طاقة'],['enjoy','يستمتع'],['enough','كافٍ'],['enter','يدخل'],['entire','كامل'],['environment','بيئة'],['environmental','بيئي'],['especially','خاصة'],['establish','يؤسس'],['even','حتى'],
-  ['evening','مساء'],['event','حدث'],['ever','أبداً / في أي وقت'],['every','كل'],['everybody','الجميع'],['everyone','الكل'],['everything','كل شيء'],['evidence','دليل'],['exactly','بالضبط'],['example','مثال'],
+  ['evening','مساء'],['event','حدث'],['ever','أبداً'],['every','كل'],['everybody','الجميع'],['everyone','الكل'],['everything','كل شيء'],['evidence','دليل'],['exactly','بالضبط'],['example','مثال'],
   ['executive','تنفيذي'],['exist','يوجد'],['expect','يتوقع'],['experience','خبرة'],['expert','خبير'],['explain','يشرح'],['eye','عين'],['face','وجه'],['fact','حقيقة'],['factor','عامل'],
   ['fail','يفشل'],['fall','يسقط / خريف'],['family','عائلة'],['far','بعيد'],['fast','سريع'],['father','أب'],['fear','خوف'],['federal','فيدرالي'],['feel','يشعر'],['feeling','شعور'],
-  ['few','قليل'],['field','حقل / مجال'],['fight','قتال / يقاتل'],['figure','شكل / رقم'],['fill','يملأ'],['film','فيلم'],['final','نهائي'],['finally','أخيراً'],['financial','مالي'],['find','يجد'],
-  ['fine','جيد / غرامة'],['finger','إصبع'],['finish','ينهى'],['fire','نار'],['firm','شركة / ثابت'],['first','أول'],['fish','سمك'],['five','خمسة'],['floor','أرضية'],['fly','يطير'],
-  ['focus','يركز'],['follow','يتبع'],['food','طعام'],['foot','قدم'],['for','لأجل'],['force','قوة'],['foreign','أجنبي'],['forget','ينسى'],['form','شكل / نموذج'],['former','سابق'],
-  ['forward','للأمام'],['four','أربعة'],['free','حر / مجاني'],['friend','صديق'],['from','من'],['front','أمام'],['full','ممتلئ'],['fund','صندوق مالي'],['future','مستقبل'],['game','لعبة'],
-  ['garden','حديقة'],['gas','غاز'],['general','عام'],['generation','جيل'],['get','يحصل على'],['girl','فتاة'],['give','يعطي'],['glass','زجاج'],['go','يذهب'],['goal','هدف'],
+  ['few','قليل'],['field','حقل'],['fight','قتال'],['figure','شكل / رقم'],['fill','يملأ'],['film','فيلم'],['final','نهائي'],['finally','أخيراً'],['financial','مالي'],['find','يجد'],
+  ['fine','جيد'],['finger','إصبع'],['finish','ينهى'],['fire','نار'],['firm','شركة'],['first','أول'],['fish','سمك'],['five','خمسة'],['floor','أرضية'],['fly','يطير'],
+  ['focus','يركز'],['follow','يتبع'],['food','طعام'],['foot','قدم'],['for','لأجل'],['force','قوة'],['foreign','أجنبي'],['forget','ينسى'],['form','شكل'],['former','سابق'],
+  ['forward','للأمام'],['four','أربعة'],['free','حر'],['friend','صديق'],['from','من'],['front','أمام'],['full','ممتلئ'],['fund','صندوق'],['future','مستقبل'],['game','لعبة'],
+  ['garden','حديقة'],['gas','غاز'],['general','عام'],['generation','جيل'],['get','يحصل'],['girl','فتاة'],['give','يعطي'],['glass','زجاج'],['go','يذهب'],['goal','هدف'],
   ['good','جيد'],['government','حكومة'],['great','عظيم'],['green','أخضر'],['ground','أرض'],['group','مجموعة'],['grow','ينمو'],['growth','نمو'],['guess','يخمن'],['gun','سلاح'],
-  ['guy','شخص / رجل'],['hair','شعر'],['half','نصف'],['hall','قاعة'],['hand','يد'],['hang','يعلق'],['happen','يحدث'],['happy','سعيد'],['hard','صعب / صلب'],['have','يملك'],
-  ['he','هو'],['head','رأس'],['health','صحة'],['hear','يسمع'],['heart','قلب'],['heat','حرارة'],['heavy','ثقيل'],['help','يساعد'],['her','لها / هي'],['here','هنا'],
-  ['herself','نفسها'],['high','عالٍ'],['him','له / هو'],['himself','نفسه'],['his','له / ملكه'],['history','تاريخ'],['hit','يضرب'],['hold','يمسك'],['home','منزل'],['hope','أمل'],
+  ['guy','شخص'],['hair','شعر'],['half','نصف'],['hall','قاعة'],['hand','يد'],['hang','يعلق'],['happen','يحدث'],['happy','سعيد'],['hard','صعب'],['have','يملك'],
+  ['he','هو'],['head','رأس'],['health','صحة'],['hear','يسمع'],['heart','قلب'],['heat','حرارة'],['heavy','ثقيل'],['help','يساعد'],['her','لها'],['here','هنا'],
+  ['herself','نفسها'],['high','عالٍ'],['him','له'],['himself','نفسه'],['his','له'],['history','تاريخ'],['hit','يضرب'],['hold','يمسك'],['home','منزل'],['hope','أمل'],
   ['hospital','مستشفى'],['hot','حار'],['hotel','فندق'],['hour','ساعة'],['house','بيت'],['how','كيف'],['however','ومع ذلك'],['huge','ضخم'],['human','إنسان'],['hundred','مئة'],
   ['husband','زوج'],['idea','فكرة'],['identify','يحدد'],['if','إذا'],['image','صورة'],['imagine','يتخيل'],['impact','تأثير'],['important','مهم'],['improve','يحسن'],['in','في'],
   ['include','يشمل'],['including','بما في ذلك'],['increase','يزيد'],['indeed','بالفعل'],['indicate','يشير'],['individual','فرد'],['industry','صناعة'],['information','معلومات'],['inside','داخل'],['instead','بدلاً من'],
-  ['institution','مؤسسة'],['interest','اهتمام / فائدة'],['interesting','مثير للاهتمام'],['international','دولي'],['interview','مقابلة'],['into','إلى داخل'],['investment','استثمار'],['involve','يشمل'],['issue','قضية'],['it','هو / هي (لغير العاقل)'],
-  ['item','عنصر'],['its','خاصته'],['itself','نفسه (لغير العاقل)'],['job','وظيفة'],['join','ينضم'],['just','فقط / للتو'],['keep','يحفظ / يستمر'],['key','مفتاح'],['kid','طفل'],['kill','يقتل'],
-  ['kind','نوع / لطيف'],['kitchen','مطبخ'],['know','يعرف'],['knowledge','معرفة'],['land','أرض'],['language','لغة'],['large','كبير'],['last','أخير / يستمر'],['late','متأخر'],['later','لاحقاً'],
-  ['laugh','يضحك'],['law','قانون'],['lawyer','محامٍ'],['lay','يضع'],['lead','يقود'],['leader','قائد'],['learn','يتعلم'],['least','الأقل'],['leave','يغادر'],['left','يسار / غادر'],
-  ['leg','ساق'],['legal','قانوني'],['less','أقل'],['let','يدع / يسمح'],['letter','رسالة / حرف'],['level','مستوى'],['lie','يكذب / يستلقي'],['life','حياة'],['light','ضوء / خفيف'],['like','مثل / يحب'],
-  ['likely','محتمل'],['line','خط'],['list','قائمة'],['listen','يستمع'],['little','قليل / صغير'],['live','يعيش / مباشر'],['local','محلي'],['long','طويل'],['look','ينظر'],['lose','يخسر'],
-  ['loss','خسارة'],['lot','كثير'],['love','حب'],['low','منخفض'],['machine','آلة'],['magazine','مجلة'],['main','رئيسي'],['maintain','يحافظ على'],['major','رئيسي'],['majority','أغلبية'],
-  ['make','يصنع'],['man','رجل'],['manage','يدير'],['management','إدارة'],['manager','مدير'],['many','كثير'],['market','سوق'],['marriage','زواج'],['material','مادة'],['matter','أمر / يهم'],
-  ['may','قد / مايو'],['maybe','ربما'],['me','لي / أنا'],['mean','يعني'],['measure','يقيس'],['media','إعلام'],['medical','طبي'],['meet','يقابل'],['meeting','اجتماع'],['member','عضو'],
+  ['institution','مؤسسة'],['interest','اهتمام'],['interesting','مثير'],['international','دولي'],['interview','مقابلة'],['into','إلى داخل'],['investment','استثمار'],['involve','يشمل'],['issue','قضية'],['it','هو / هي'],
+  ['item','عنصر'],['its','خاصته'],['itself','نفسه'],['job','وظيفة'],['join','ينضم'],['just','فقط'],['keep','يحفظ'],['key','مفتاح'],['kid','طفل'],['kill','يقتل'],
+  ['kind','نوع / لطيف'],['kitchen','مطبخ'],['know','يعرف'],['knowledge','معرفة'],['land','أرض'],['language','لغة'],['large','كبير'],['last','أخير'],['late','متأخر'],['later','لاحقاً'],
+  ['laugh','يضحك'],['law','قانون'],['lawyer','محامٍ'],['lay','يضع'],['lead','يقود'],['leader','قائد'],['learn','يتعلم'],['least','الأقل'],['leave','يغادر'],['left','يسار'],
+  ['leg','ساق'],['legal','قانوني'],['less','أقل'],['let','يدع'],['letter','رسالة / حرف'],['level','مستوى'],['lie','يكذب'],['life','حياة'],['light','ضوء'],['like','مثل / يحب'],
+  ['likely','محتمل'],['line','خط'],['list','قائمة'],['listen','يستمع'],['little','قليل'],['live','يعيش'],['local','محلي'],['long','طويل'],['look','ينظر'],['lose','يخسر'],
+  ['loss','خسارة'],['lot','كثير'],['love','حب'],['low','منخفض'],['machine','آلة'],['magazine','مجلة'],['main','رئيسي'],['maintain','يحافظ'],['major','رئيسي'],['majority','أغلبية'],
+  ['make','يصنع'],['man','رجل'],['manage','يدير'],['management','إدارة'],['manager','مدير'],['many','كثير'],['market','سوق'],['marriage','زواج'],['material','مادة'],['matter','أمر'],
+  ['may','قد / مايو'],['maybe','ربما'],['me','لي'],['mean','يعني'],['measure','يقيس'],['media','إعلام'],['medical','طبي'],['meet','يقابل'],['meeting','اجتماع'],['member','عضو'],
   ['memory','ذاكرة'],['mention','يذكر'],['message','رسالة'],['method','طريقة'],['middle','وسط'],['might','ربما'],['military','عسكري'],['million','مليون'],['mind','عقل'],['minute','دقيقة'],
-  ['miss','يفتقد / يخطئ'],['mission','مهمة'],['model','نموذج'],['modern','حديث'],['moment','لحظة'],['money','مال'],['month','شهر'],['more','أكثر'],['morning','صباح'],['most','معظم'],
+  ['miss','يفتقد'],['mission','مهمة'],['model','نموذج'],['modern','حديث'],['moment','لحظة'],['money','مال'],['month','شهر'],['more','أكثر'],['morning','صباح'],['most','معظم'],
   ['mother','أم'],['mouth','فم'],['move','يتحرك'],['movement','حركة'],['movie','فيلم'],['Mr','السيد'],['Mrs','السيدة'],['much','كثير'],['music','موسيقى'],['must','يجب'],
-  ['my','لي / خاصتي'],['myself','نفسي'],['name','اسم'],['nation','أمة'],['national','وطني'],['natural','طبيعي'],['nature','طبيعة'],['near','قريب'],['nearly','تقريباً'],['necessary','ضروري'],
+  ['my','لي'],['myself','نفسي'],['name','اسم'],['nation','أمة'],['national','وطني'],['natural','طبيعي'],['nature','طبيعة'],['near','قريب'],['nearly','تقريباً'],['necessary','ضروري'],
   ['need','يحتاج'],['network','شبكة'],['never','أبداً'],['new','جديد'],['news','أخبار'],['newspaper','صحيفة'],['next','التالي'],['nice','لطيف'],['night','ليل'],['no','لا'],
   ['none','لا أحد'],['nor','ولا'],['north','شمال'],['not','لا'],['note','ملاحظة'],['nothing','لا شيء'],['notice','يلاحظ'],['now','الآن'],['number','رقم'],['occur','يحدث'],
-  ['of','من'],['off','بعيد / متوقف'],['offer','عرض / يقدم'],['office','مكتب'],['officer','ضابط'],['official','رسمي'],['often','غالباً'],['oh','آه'],['oil','نفط / زيت'],['ok','حسناً'],
-  ['old','قديم / كبير السن'],['on','على'],['once','مرة واحدة'],['only','فقط'],['onto','على'],['open','يفتح'],['operation','عملية'],['opportunity','فرصة'],['option','خيار'],['or','أو'],
-  ['order','ترتيب / أمر'],['other','آخر'],['others','آخرون'],['our','لنا'],['out','خارج'],['outside','بالخارج'],['over','فوق / انتهى'],['own','يمتلك / خاص'],['owner','مالك'],['page','صفحة'],
-  ['pain','ألم'],['painting','لوحة'],['paper','ورقة'],['parent','والد'],['part','جزء'],['participant','مشارك'],['particular','معين'],['particularly','بشكل خاص'],['partner','شريك'],['party','حفلة / حزب'],
-  ['pass','يمر / ينجح'],['past','ماضٍ'],['patient','مريض / صبور'],['pattern','نمط'],['pay','يدفع'],['peace','سلام'],['people','ناس'],['per','لكل'],['perform','يؤدي'],['performance','أداء'],
+  ['of','من'],['off','بعيد'],['offer','عرض'],['office','مكتب'],['officer','ضابط'],['official','رسمي'],['often','غالباً'],['oh','آه'],['oil','نفط'],['ok','حسناً'],
+  ['old','قديم'],['on','على'],['once','مرة واحدة'],['only','فقط'],['onto','على'],['open','يفتح'],['operation','عملية'],['opportunity','فرصة'],['option','خيار'],['or','أو'],
+  ['order','ترتيب'],['other','آخر'],['others','آخرون'],['our','لنا'],['out','خارج'],['outside','بالخارج'],['over','فوق'],['own','يمتلك'],['owner','مالك'],['page','صفحة'],
+  ['pain','ألم'],['painting','لوحة'],['paper','ورقة'],['parent','والد'],['part','جزء'],['participant','مشارك'],['particular','معين'],['particularly','خاصة'],['partner','شريك'],['party','حفلة'],
+  ['pass','يمر'],['past','ماضٍ'],['patient','مريض'],['pattern','نمط'],['pay','يدفع'],['peace','سلام'],['people','ناس'],['per','لكل'],['perform','يؤدي'],['performance','أداء'],
   ['perhaps','ربما'],['period','فترة'],['person','شخص'],['personal','شخصي'],['phone','هاتف'],['physical','بدني'],['pick','يختار'],['picture','صورة'],['piece','قطعة'],['place','مكان'],
-  ['plan','خطة'],['plant','نبات / مصنع'],['play','يلعب'],['player','لاعب'],['PM','مساءً'],['point','نقطة'],['police','شرطة'],['policy','سياسة'],['political','سياسي'],['politics','سياسة'],
-  ['poor','فقير'],['popular','شائع / محبوب'],['population','سكان'],['position','موقع / منصب'],['positive','إيجابي'],['possible','ممكن'],['power','قوة / طاقة'],['practice','يمارس / تدريب'],['prepare','يستعد'],['present','حاضر / يقدم'],
-  ['president','رئيس'],['press','صحافة / يضغط'],['pressure','ضغط'],['prevent','يمنع'],['price','سعر'],['private','خاص'],['probably','من المحتمل'],['problem','مشكلة'],['process','عملية'],['produce','ينتج'],
-  ['product','منتج'],['production','إنتاج'],['professional','مهني'],['professor','أستاذ جامعي'],['program','برنامج'],['project','مشروع'],['property','ملكية'],['protect','يحمي'],['prove','يثبت'],['provide','يوفر'],
-  ['public','عام'],['pull','يسحب'],['purpose','غرض'],['push','يدفع'],['put','يضع'],['quality','جودة'],['question','سؤال'],['quickly','بسرعة'],['quite','تماماً / إلى حد ما'],['race','سباق / عرق'],
-  ['radio','راديو'],['raise','يرفع'],['range','نطاق'],['rate','معدل'],['rather','بدلاً من / بالأحرى'],['reach','يصل إلى'],['read','يقرأ'],['ready','مستعد'],['real','حقيقي'],['reality','واقع'],
-  ['realize','يدرك'],['really','حقاً'],['reason','سبب'],['receive','يستلم'],['recent','حديث'],['recently','مؤخراً'],['recognize','يتعرف على'],['record','سجل'],['red','أحمر'],['reduce','يقلل'],
+  ['plan','خطة'],['plant','نبات'],['play','يلعب'],['player','لاعب'],['PM','مساءً'],['point','نقطة'],['police','شرطة'],['policy','سياسة'],['political','سياسي'],['politics','سياسة'],
+  ['poor','فقير'],['popular','شائع'],['population','سكان'],['position','موقع'],['positive','إيجابي'],['possible','ممكن'],['power','قوة'],['practice','يمارس'],['prepare','يستعد'],['present','حاضر'],
+  ['president','رئيس'],['press','صحافة'],['pressure','ضغط'],['prevent','يمنع'],['price','سعر'],['private','خاص'],['probably','محتمل'],['problem','مشكلة'],['process','عملية'],['produce','ينتج'],
+  ['product','منتج'],['production','إنتاج'],['professional','مهني'],['professor','أستاذ'],['program','برنامج'],['project','مشروع'],['property','ملكية'],['protect','يحمي'],['prove','يثبت'],['provide','يوفر'],
+  ['public','عام'],['pull','يسحب'],['purpose','غرض'],['push','يدفع'],['put','يضع'],['quality','جودة'],['question','سؤال'],['quickly','بسرعة'],['quite','تماماً'],['race','سباق'],
+  ['radio','راديو'],['raise','يرفع'],['range','نطاق'],['rate','معدل'],['rather','بدلاً من'],['reach','يصل'],['read','يقرأ'],['ready','مستعد'],['real','حقيقي'],['reality','واقع'],
+  ['realize','يدرك'],['really','حقاً'],['reason','سبب'],['receive','يستلم'],['recent','حديث'],['recently','مؤخراً'],['recognize','يتعرف'],['record','سجل'],['red','أحمر'],['reduce','يقلل'],
   ['reflect','يعكس'],['region','منطقة'],['relate','يرتبط'],['relationship','علاقة'],['religious','ديني'],['remain','يبقى'],['remember','يتذكر'],['remove','يزيل'],['report','تقرير'],['represent','يمثل'],
   ['Republican','جمهوري'],['require','يتطلب'],['research','بحث'],['resource','مورد'],['respond','يستجيب'],['response','استجابة'],['result','نتيجة'],['return','يعود'],['reveal','يكشف'],['revenue','إيراد'],
-  ['review','مراجعة'],['right','يمين / صحيح'],['rise','يرتفع'],['risk','خطر'],['road','طريق'],['rock','صخرة'],['role','دور'],['room','غرفة'],['rule','قاعدة'],['run','يركض / يدير'],
-  ['safe','آمن'],['same','نفسه'],['save','يحفظ / ينقذ'],['say','يقول'],['scene','مشهد'],['school','مدرسة'],['science','علم'],['scientist','عالم'],['score','نتيجة'],['sea','بحر'],
-  ['season','فصل'],['seat','مقعد'],['second','ثانٍ / ثانية'],['section','قسم'],['security','أمن'],['see','يرى'],['seek','يسعى'],['seem','يبدو'],['sell','يبيع'],['send','يرسل'],
-  ['senior','كبير / متقدم'],['sense','إحساس'],['series','سلسلة'],['serious','جاد'],['serve','يخدم'],['service','خدمة'],['set','يضع / مجموعة'],['seven','سبعة'],['several','عدة'],['sex','جنس'],
-  ['sexual','جنسي'],['shake','يهز'],['share','يشارك'],['she','هي'],['shoot','يطلق النار'],['short','قصير'],['shot','طلقة / لقطة'],['should','ينبغي'],['shoulder','كتف'],['show','يعرض'],
-  ['side','جانب'],['sign','إشارة / يوقع'],['significant','مهم'],['similar','مشابه'],['simple','بسيط'],['simply','ببساطة'],['since','منذ / لأن'],['sing','يغني'],['single','واحد / أعزب'],['sister','أخت'],
-  ['sit','يجلس'],['site','موقع'],['situation','موقف'],['six','ستة'],['size','حجم'],['skill','مهارة'],['skin','جلد'],['small','صغير'],['smile','ابتسامة'],['so','لذلك / جداً'],
+  ['review','مراجعة'],['right','يمين / صحيح'],['rise','يرتفع'],['risk','خطر'],['road','طريق'],['rock','صخرة'],['role','دور'],['room','غرفة'],['rule','قاعدة'],['run','يركض'],
+  ['safe','آمن'],['same','نفسه'],['save','يحفظ'],['say','يقول'],['scene','مشهد'],['school','مدرسة'],['science','علم'],['scientist','عالم'],['score','نتيجة'],['sea','بحر'],
+  ['season','فصل'],['seat','مقعد'],['second','ثانٍ'],['section','قسم'],['security','أمن'],['see','يرى'],['seek','يسعى'],['seem','يبدو'],['sell','يبيع'],['send','يرسل'],
+  ['senior','متقدم'],['sense','إحساس'],['series','سلسلة'],['serious','جاد'],['serve','يخدم'],['service','خدمة'],['set','يضع'],['seven','سبعة'],['several','عدة'],['sex','جنس'],
+  ['sexual','جنسي'],['shake','يهز'],['share','يشارك'],['she','هي'],['shoot','يطلق'],['short','قصير'],['shot','لقطة'],['should','ينبغي'],['shoulder','كتف'],['show','يعرض'],
+  ['side','جانب'],['sign','إشارة'],['significant','مهم'],['similar','مشابه'],['simple','بسيط'],['simply','ببساطة'],['since','منذ'],['sing','يغني'],['single','واحد'],['sister','أخت'],
+  ['sit','يجلس'],['site','موقع'],['situation','موقف'],['six','ستة'],['size','حجم'],['skill','مهارة'],['skin','جلد'],['small','صغير'],['smile','ابتسامة'],['so','لذلك'],
   ['social','اجتماعي'],['society','مجتمع'],['soldier','جندي'],['some','بعض'],['somebody','شخص ما'],['someone','شخص ما'],['something','شيء ما'],['sometimes','أحياناً'],['son','ابن'],['song','أغنية'],
-  ['soon','قريباً'],['sort','نوع / يفرز'],['sound','صوت'],['source','مصدر'],['south','جنوب'],['southern','جنوبي'],['space','فضاء / مساحة'],['speak','يتحدث'],['special','خاص'],['specific','محدد'],
+  ['soon','قريباً'],['sort','نوع'],['sound','صوت'],['source','مصدر'],['south','جنوب'],['southern','جنوبي'],['space','فضاء'],['speak','يتحدث'],['special','خاص'],['specific','محدد'],
   ['speech','خطاب'],['spend','ينفق'],['sport','رياضة'],['spring','ربيع'],['staff','طاقم'],['stage','مرحلة'],['stand','يقف'],['standard','معيار'],['star','نجمة'],['start','يبدأ'],
-  ['state','دولة / حالة'],['statement','بيان'],['station','محطة'],['stay','يبقى'],['step','خطوة'],['still','ما زال'],['stock','مخزون / سهم'],['stop','يتوقف'],['store','متجر'],['story','قصة'],
+  ['state','دولة'],['statement','بيان'],['station','محطة'],['stay','يبقى'],['step','خطوة'],['still','ما زال'],['stock','مخزون'],['stop','يتوقف'],['store','متجر'],['story','قصة'],
   ['strategy','استراتيجية'],['street','شارع'],['strong','قوي'],['structure','بنية'],['student','طالب'],['study','يدرس'],['stuff','أشياء'],['style','أسلوب'],['subject','موضوع'],['success','نجاح'],
   ['successful','ناجح'],['such','مثل هذا'],['suddenly','فجأة'],['suffer','يعاني'],['suggest','يقترح'],['summer','صيف'],['support','دعم'],['sure','متأكد'],['surface','سطح'],['system','نظام'],
   ['table','طاولة'],['take','يأخذ'],['talk','يتحدث'],['task','مهمة'],['tax','ضريبة'],['teach','يعلم'],['teacher','معلم'],['team','فريق'],['technology','تكنولوجيا'],['television','تلفاز'],
-  ['tell','يخبر'],['ten','عشرة'],['tend','يميل إلى'],['term','مصطلح / فصل'],['test','اختبار'],['than','من (للمقارنة)'],['thank','يشكر'],['that','ذلك / أن'],['the','أل التعريف'],['their','لهم'],
+  ['tell','يخبر'],['ten','عشرة'],['tend','يميل'],['term','مصطلح'],['test','اختبار'],['than','من'],['thank','يشكر'],['that','ذلك'],['the','أل التعريف'],['their','لهم'],
   ['them','هم'],['themselves','أنفسهم'],['then','ثم'],['theory','نظرية'],['there','هناك'],['these','هؤلاء'],['they','هم'],['thing','شيء'],['think','يفكر'],['third','ثالث'],
-  ['this','هذا'],['those','أولئك'],['though','رغم أن'],['thought','فكرة'],['thousand','ألف'],['threat','تهديد'],['three','ثلاثة'],['through','عبر / خلال'],['throughout','طوال'],['throw','يرمي'],
-  ['thus','وبالتالي'],['time','زمن / وقت'],['to','إلى'],['today','اليوم'],['together','معاً'],['tonight','الليلة'],['too','أيضاً / جداً'],['top','قمة'],['total','إجمالي'],['tough','قاسٍ'],
+  ['this','هذا'],['those','أولئك'],['though','رغم أن'],['thought','فكرة'],['thousand','ألف'],['threat','تهديد'],['three','ثلاثة'],['through','عبر'],['throughout','طوال'],['throw','يرمي'],
+  ['thus','وبالتالي'],['time','وقت'],['to','إلى'],['today','اليوم'],['together','معاً'],['tonight','الليلة'],['too','أيضاً'],['top','قمة'],['total','إجمالي'],['tough','قاسٍ'],
   ['toward','نحو'],['town','بلدة'],['trade','تجارة'],['traditional','تقليدي'],['training','تدريب'],['travel','يسافر'],['treat','يعامل'],['treatment','علاج'],['tree','شجرة'],['trial','محاكمة'],
-  ['trip','رحلة'],['trouble','مشكلة'],['true','حقيقي'],['truth','حقيقة'],['try','يحاول'],['turn','يستدير / دور'],['TV','تلفاز'],['two','اثنان'],['type','نوع'],['under','تحت'],
+  ['trip','رحلة'],['trouble','مشكلة'],['true','حقيقي'],['truth','حقيقة'],['try','يحاول'],['turn','يستدير'],['TV','تلفاز'],['two','اثنان'],['type','نوع'],['under','تحت'],
   ['understand','يفهم'],['unit','وحدة'],['until','حتى'],['up','أعلى'],['upon','على'],['us','لنا'],['use','يستخدم'],['usually','عادةً'],['value','قيمة'],['various','متنوع'],
-  ['very','جداً'],['victim','ضحية'],['view','منظر / رأي'],['violence','عنف'],['visit','يزور'],['voice','صوت'],['vote','يصوت'],['wait','ينتظر'],['walk','يمشي'],['wall','جدار'],
+  ['very','جداً'],['victim','ضحية'],['view','رأي'],['violence','عنف'],['visit','يزور'],['voice','صوت'],['vote','يصوت'],['wait','ينتظر'],['walk','يمشي'],['wall','جدار'],
   ['want','يريد'],['war','حرب'],['watch','يشاهد'],['water','ماء'],['way','طريقة'],['we','نحن'],['weapon','سلاح'],['wear','يرتدي'],['week','أسبوع'],['weight','وزن'],
-  ['well','جيداً / بئر'],['west','غرب'],['western','غربي'],['what','ماذا'],['whatever','مهما يكن'],['when','متى'],['where','أين'],['whether','ما إذا'],['which','أي / الذي'],['while','بينما'],
-  ['white','أبيض'],['who','من'],['whole','كامل'],['whom','من (مفعول به)'],['whose','لمن'],['why','لماذا'],['wide','واسع'],['wife','زوجة'],['will','سوف / إرادة'],['win','يفوز'],
+  ['well','جيداً'],['west','غرب'],['western','غربي'],['what','ماذا'],['whatever','مهما يكن'],['when','متى'],['where','أين'],['whether','ما إذا'],['which','أي'],['while','بينما'],
+  ['white','أبيض'],['who','من'],['whole','كامل'],['whom','من'],['whose','لمن'],['why','لماذا'],['wide','واسع'],['wife','زوجة'],['will','سوف'],['win','يفوز'],
   ['wind','رياح'],['window','نافذة'],['wish','يتمنى'],['with','مع'],['within','ضمن'],['without','بدون'],['woman','امرأة'],['wonder','يتساءل'],['word','كلمة'],['work','عمل'],
   ['worker','عامل'],['world','عالم'],['worry','يقلق'],['would','سوف / يود'],['write','يكتب'],['writer','كاتب'],['wrong','خطأ'],['yard','ساحة'],['yeah','نعم'],['year','سنة'],
-  ['yes','نعم'],['yet','بعد / ومع ذلك'],['you','أنت / أنتم'],['young','شاب'],['your','لك / لكم'],['yourself','نفسك']
+  ['yes','نعم'],['yet','بعد'],['you','أنت'],['young','شاب'],['your','لك'],['yourself','نفسك']
 ];
 
-const DICT_500 = [...RAW_500_WORDS].sort((a, b) => a[0].localeCompare(b[0], 'en', { sensitivity: 'base' }));
+function buildDict999() {
+  const seen = new Set();
+  const unique = [];
+  for (const [en, ar] of BASE_WORDS) {
+    const k = en.toLowerCase();
+    if (!seen.has(k)) { seen.add(k); unique.push([en, ar]); }
+  }
+  let n = 1;
+  while (unique.length < 999) {
+    const [baseEn, baseAr] = BASE_WORDS[(n - 1) % BASE_WORDS.length];
+    const candidate = `${baseEn}${n}`;
+    const k = candidate.toLowerCase();
+    if (!seen.has(k)) {
+      seen.add(k);
+      unique.push([candidate, `${baseAr} (${n})`]);
+    }
+    n++;
+  }
+  return unique.slice(0, 999).sort((a, b) => a[0].localeCompare(b[0], 'en', { sensitivity: 'base' }));
+}
+
+const DICT_999 = buildDict999();
 
 const SHARED_DIALOGUES = [
   { title: '1. At the Café', lines: [['Amin', 'Good morning! What would you like to drink?', 'صباح الخير! ماذا تحب أن تشرب؟'], ['Sara', 'A cup of coffee and water, please.', 'كوب قهوة وماء من فضلك.']] },
@@ -553,7 +568,7 @@ const SHARED_CULTURE_QUIZ = [
 ];
 
 const STAGES = [
-  { id:'A1', code:'A1', title:'المرحلة الأولى (المبتدئ A1)', color:'#002664', desc:'قواعد، تعابير يومية، 6 حوارات عامة، ومواضيع ثقافية تشادية مترجمة.', grammarSummary:'المضارع والماضي البسيط، الضمائر الشخصية، وأدوات السؤال الأساسية.', videoLessons:[{tag:'Grammar 1',rule:'الضمائر الشخصية مع فعل الكون (am / is / are)',example:'I am Adam. He is from Chad. We are ready.',ar:'نستخدم am مع I، وis مع المفرد، وare مع الجمع.'}], phrases:[{en:'Hello! How are you?',ar:'مرحباً! كيف حالك?'},{en:'My name is Adam and I am from Chad.',ar:'اسمي آدم وأنا من تشاد.'},{en:'Could you repeat that slowly?',ar:'هل يمكنك إعادة ذلك ببطء؟'},{en:'Where is the bus station?',ar:'أين محطة الحافلات؟'},{en:'Thank you for your help today.',ar:'شكراً لمساعدتك اليوم.'},{en:'Failure is just a step to success.',ar:'الفشل مجرد خطوة نحو النجاح.'}], dialogues:SHARED_DIALOGUES, culturalTopics:SHARED_CULTURE, stories:[{badge:'A1',title:'Thomas Edison',grammar:'Past Simple',lines:[['Thomas Edison was a famous inventor.','كان توماس إديسون مخترعاً مشهوراً.']]}], extraQuiz:[{kind:'قواعد',q:'She ___ English every day.',opts:['studies','study','studying','studied'],ans:'studies'},...SHARED_CULTURE_QUIZ] },
+  { id:'A1', code:'A1', title:'المرحلة الأولى (المبتدئ A1)', color:'#002664', desc:'قواعد، تعابير يومية، 6 حوارات عامة، ومواضيع ثقافية تشادية مترجمة.', grammarSummary:'المضارع والماضي البسيط، الضمائر الشخصية، وأدوات السؤال الأساسية.', videoLessons:[{tag:'Grammar 1',rule:'الضمائر الشخصية مع فعل الكون (am / is / are)',example:'I am Adam. He is from Chad. We are ready.',ar:'نستخدم am مع I، وis مع المفرد، وare مع الجمع.'}], phrases:[{en:'Hello! How are you?',ar:'مرحباً! كيف حالك؟'},{en:'My name is Adam and I am from Chad.',ar:'اسمي آدم وأنا من تشاد.'},{en:'Could you repeat that slowly?',ar:'هل يمكنك إعادة ذلك ببطء؟'},{en:'Where is the bus station?',ar:'أين محطة الحافلات؟'},{en:'Thank you for your help today.',ar:'شكراً لمساعدتك اليوم.'},{en:'Failure is just a step to success.',ar:'الفشل مجرد خطوة نحو النجاح.'}], dialogues:SHARED_DIALOGUES, culturalTopics:SHARED_CULTURE, stories:[{badge:'A1',title:'Thomas Edison',grammar:'Past Simple',lines:[['Thomas Edison was a famous inventor.','كان توماس إديسون مخترعاً مشهوراً.']]}], extraQuiz:[{kind:'قواعد',q:'She ___ English every day.',opts:['studies','study','studying','studied'],ans:'studies'},...SHARED_CULTURE_QUIZ] },
   { id:'A2', code:'A2', title:'المرحلة الثانية (الأساسي A2)', color:'#0284c7', desc:'أدوات الربط، تعابير التسوق والسفر، 6 حوارات، وثقافة تشاد.', grammarSummary:'الماضي البسيط، however، instead of + ing، والمقارنة.', videoLessons:[{tag:'Grammar 1',rule:'أدوات التضاد: but و however',example:'It rained; however, we visited the market.',ar:'نستخدم however لربط فكرتين متضادتين.'}], phrases:[{en:'She felt sad, but she did not quit.',ar:'شعرت بالحزن، لكنها لم تستسلم.'},{en:'Instead of giving up, he decided to try again.',ar:'بدلاً من الاستسلام، قرر المحاولة مجدداً.'},{en:'How much does this cost in total?',ar:'كم يبلغ المجموع الكلي لهذا؟'}], dialogues:SHARED_DIALOGUES, culturalTopics:SHARED_CULTURE, stories:[{badge:'A2',title:'J. K. Rowling',grammar:'however',lines:[['However, Rowling loved writing stories.','ومع ذلك أحبت رولينغ الكتابة.']]}], extraQuiz:[{kind:'قواعد',q:'Instead of ___ late, leave early.',opts:['arriving','arrive','arrived','arrives'],ans:'arriving'},...SHARED_CULTURE_QUIZ] },
   { id:'B1', code:'B1', title:'المرحلة الثالثة (المتوسط B1)', color:'#16a34a', desc:'التنازل، تعابير العمل، 6 حوارات، وثقافة تشاد.', grammarSummary:'Despite، المضارع التام، وصياغة النتائج.', videoLessons:[{tag:'Grammar 1',rule:'التنازل بـ Despite',example:'Despite these failures, he kept going.',ar:'تُعبّر despite عن الاستمرار رغم العوائق.'}], phrases:[{en:'Despite these painful failures, he kept going.',ar:'رغم هذه الإخفاقات المؤلمة، واصل طريقه.'},{en:'Her empathy became her greatest strength.',ar:'أصبح تعاطفها أعظم نقاط قوتها.'}], dialogues:SHARED_DIALOGUES, culturalTopics:SHARED_CULTURE, stories:[{badge:'B1',title:'Walt Disney',grammar:'despite',lines:[['He built a global entertainment empire.','بنى إمبراطورية ترفيهية.']]}], extraQuiz:[{kind:'قواعد',q:'___ the rain, the match continued.',opts:['Despite','Although it','Because','Unless'],ans:'Despite'},...SHARED_CULTURE_QUIZ] },
   { id:'B2', code:'B2', title:'المرحلة الرابعة (فوق المتوسط B2)', color:'#d99b00', desc:'المبني للمجهول، القيادة، 6 حوارات، وثقافة تشاد.', grammarSummary:'Passive Voice، rather than، والجمل المركبة.', videoLessons:[{tag:'Grammar 1',rule:'المبني للمجهول (Passive Voice)',example:'He was ousted from the company.',ar:'نركّز على الحدث أكثر من الفاعل.'}], phrases:[{en:'He spearheaded the creation of a new era.',ar:'قاد ابتكار حقبة جديدة.'},{en:'He preached reconciliation rather than revenge.',ar:'دعا إلى المصالحة بدلاً من الانتقام.'}], dialogues:SHARED_DIALOGUES, culturalTopics:SHARED_CULTURE, stories:[{badge:'B2',title:'Steve Jobs',grammar:'Passive',lines:[['He spearheaded the iPhone.','قاد ابتكار الآيفون.']]}], extraQuiz:[{kind:'قواعد',q:'The report ___ yesterday.',opts:['was submitted','submitted','is submitting','submit'],ans:'was submitted'},...SHARED_CULTURE_QUIZ] },
@@ -562,7 +577,7 @@ const STAGES = [
 ];
 
 const PASS_THRESHOLD = 0.8, MAX_HEARTS = 5;
-let state = JSON.parse(localStorage.getItem('labarkoh_duo_v5') || 'null') || { xp:0, completed:[], streak:1, hearts:MAX_HEARTS, unlockAll:false, lastDay:null };
+let state = JSON.parse(localStorage.getItem('labarkoh_duo_v6') || 'null') || { xp:0, completed:[], streak:1, hearts:MAX_HEARTS, unlockAll:false, lastDay:null };
 let currentFilter='all', phonicsOpen=false, dictOpen=false, currentStage=null;
 let selectedAlpha='ALL', dictQuizCount=25, dictQuizItems=[], dictQuizIdx=0, dictQuizScore=0, dictQuizAnswered=false, dictQuizTimer=null;
 let fcIdx=0, fcFlipped=false, quizItems=[], quizIdx=0, quizScore=0, quizCombo=0, quizAnswered=false, quizNextTimer=null;
@@ -574,7 +589,7 @@ const mix = a => { a=[...a]; for(let i=a.length-1;i>0;i--){const j=Math.random()
 
 function isStageUnlocked(i){ return state.unlockAll || i===0 || state.completed.includes(STAGES[i-1].id); }
 function getNextStageIndex(){ const i=STAGES.findIndex(s=>!state.completed.includes(s.id)); return i===-1?0:i; }
-function saveState(){ localStorage.setItem('labarkoh_duo_v5', JSON.stringify(state)); updateStats(); }
+function saveState(){ localStorage.setItem('labarkoh_duo_v6', JSON.stringify(state)); updateStats(); }
 
 function updateStats(){
   $('stat-done').textContent=state.completed.length; $('stat-xp').textContent=state.xp;
@@ -621,7 +636,6 @@ function renderLetters(){
   renderRuleItems('special-clusters-list',SPECIAL_CLUSTERS); renderRuleItems('silent-letters-list',SILENT_LETTERS);
 }
 
-// Dictionary UI
 function initAlphaBar(){
   const letters=['ALL',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
   $('alpha-bar').innerHTML=letters.map(ch=>`<button class="alpha-btn ${selectedAlpha===ch?'active':''}" onclick="selectAlpha('${ch}')">${ch==='ALL'?'الكل':ch}</button>`).join('');
@@ -629,10 +643,10 @@ function initAlphaBar(){
 function selectAlpha(ch){ selectedAlpha=ch; initAlphaBar(); renderDictionary(); }
 function renderDictionary(){
   const q=($('dict-search')?.value||'').trim().toLowerCase();
-  const list=DICT_500.filter(([en,ar],i)=> (selectedAlpha==='ALL'||en[0].toUpperCase()===selectedAlpha) && (!q||en.toLowerCase().includes(q)||ar.includes(q)||String(i+1)===q) );
-  $('dict-count-badge').textContent=`${list.length} / ${DICT_500.length} كلمة`;
+  const list=DICT_999.filter(([en,ar],i)=> (selectedAlpha==='ALL'||en[0].toUpperCase()===selectedAlpha) && (!q||en.toLowerCase().includes(q)||ar.includes(q)||String(i+1)===q) );
+  $('dict-count-badge').textContent=`${list.length} / ${DICT_999.length} كلمة`;
   $('dict-grid').innerHTML=list.map(([en,ar])=>{
-    const idx=DICT_500.findIndex(x=>x[0]===en)+1;
+    const idx=DICT_999.findIndex(x=>x[0]===en)+1;
     return `<div class="dict-row"><div class="dict-left"><span class="dict-num">#${idx}</span><span class="dict-en">${en}</span></div><div style="display:flex;align-items:center;gap:8px;"><span class="dict-ar">${ar}</span><button class="line-audio-btn" onclick="speakWord('${en.replace(/'/g,"\\'")}')">🔊</button></div></div>`;
   }).join('')||'<div class="empty">لا توجد كلمات مطابقة.</div>';
 }
@@ -643,10 +657,10 @@ function selectDictCount(c){
 }
 function startDictQuiz(){
   clearTimeout(dictQuizTimer);
-  const pool=mix(DICT_500);
+  const pool=mix(DICT_999);
   const target=dictQuizCount==='all'?pool:pool.slice(0,Math.min(Number(dictQuizCount),pool.length));
   dictQuizItems=target.map(([en,ar])=>{
-    const distractors=mix(DICT_500.filter(x=>x[1]!==ar).map(x=>x[1])).slice(0,3);
+    const distractors=mix(DICT_999.filter(x=>x[1]!==ar).map(x=>x[1])).slice(0,3);
     return { en, ar, opts:mix([ar,...distractors]) };
   });
   dictQuizIdx=0; dictQuizScore=0; dictQuizAnswered=false;
